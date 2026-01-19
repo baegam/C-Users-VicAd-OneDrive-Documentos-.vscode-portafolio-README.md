@@ -1,2 +1,5 @@
-# C-Users-VicAd-OneDrive-Documentos-.vscode-portafolio-README.md
-Programa en Python con menú de operaciones – Práctica 1
+# Práctica 1 – Diseño y desarrollo de software
+
+Programa en Python desarrollado en equipo usando Git y GitHub.
+Incluye menú de operaciones matemáticas básicas.
+
